@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Higher Secondary School</title>
+
+  <!-- Internal CSS -->
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #dbcedc;
+    }
+
+    header {
+      background: linear-gradient(135deg, #007BFF, #0056b3);
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    nav ul li {
+      display: inline;
+      margin: 0 20px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 5px;
+      transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+    }
+
+    nav ul li a:hover {
+      background: #FF0461;
+      transform: scale(1.05);
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    main {
+      padding: 30px;
+    }
+
+    .content {
+      margin-right: 20px;
+    }
+
+    .section-content {
+      display: flex;
+      align-items: flex-start;
+    }
+
+    .text-content {
+      flex: 1;
+      margin-right: 20px;
+    }
+
+    .image-container {
+      flex: 0 0 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .image-container img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    section {
+      background: white;
+      margin: 30px 0;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s, background 0.3s;
+    }
+
+    section:hover {
+      transform: scale(1.03);
+      background: #FFF8DC;
+    }
+
+    h2 {
+      color: #007BFF;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #007BFF;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px 0;
+      background: #007BFF;
+      color: white;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    form label {
+      margin-top: 15px;
+    }
+
+    form input,
+    form textarea {
+      padding: 12px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      transition: border-color 0.3s;
+    }
+
+    form input:focus,
+    form textarea:focus {
+      border-color: #007BFF;
+    }
+
+    form button {
+      margin-top: 15px;
+      padding: 12px;
+      background: #28a745;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s, box-shadow 0.3s;
+    }
+
+    form button:hover {
+      background: #218838;
+      transform: scale(1.05);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    #responseMessage {
+      margin: 10px 0;
+      color: #28a745;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: 3em;
+      color: #FFFF00;
+      text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.7);
+      animation: fadeInOut 3s infinite;
+    }
+
+    @keyframes fadeInOut {
+      0%, 100% {
+        opacity: 0;
+      }
+      50% {
+        opacity: 1;
+      }
+    }
+
+    .image-gallery {
+      display: flex;
+      gap: 15px;
+    }
+
+    .image-gallery img {
+      width: 250px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Digital Higher Secondary School</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#students">Students</a></li>
+        <li><a href="#teachers">Teachers</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <div class="content">
+
+      <section id="home">
+        <h2>Home</h2>
+        <div class="section-content">
+          <div class="text-content">
+            <p>At Digital Higher Secondary School, we embrace a student-centred approach that fosters mindful independence and critical thinking. Our curriculum encourages students to take ownership of their learning, enhancing problem-solving skills and confidence.</p>
+          </div>
+          <div class="image-container">
+            <img src="istockphoto-1459941554-612x612.jpg" alt="School Building">
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About Us</h2>
+        <div class="section-content">
+          <div class="text-content">
+            <p>We are dedicated to providing quality education with modern teaching methodologies. Our school focuses on academic excellence, extracurricular activities, and character building.</p>
+          </div>
+          <div class="image-container">
+            <img src="istockphoto-1459941554-612x612.jpg" alt="Students studying">
+          </div>
+        </div>
+      </section>
+
+      <section id="courses">
+        <h2>Courses</h2>
+        <p>We offer Science, Management, Humanities and IT streams with a wide range of elective subjects to match student interest and career goals.</p>
+      </section>
+
+      <section id="students">
+        <h2>Students</h2>
+        <p>Our students are encouraged to participate in debates, projects, and leadership activities, preparing them for future challenges.</p>
+      </section>
+
+      <section id="teachers">
+        <h2>Teachers</h2>
+        <p>We have a highly experienced team of teachers dedicated to mentoring students and helping them excel in both academics and life skills.</p>
+      </section>
+
+      <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="image-gallery">
+          <img src="istockphoto-1459941554-612x612.jpg" alt="Event 1">
+          <img src="istockphoto-1459941554-612x612.jpg" alt="Event 2">
+        </div>
+      </section>
+
+      <section id="faq">
+        <h2>FAQ</h2>
+        <div class="faq-item">
+          <h3>What courses do you offer?</h3>
+          <p>We offer Science, Management, Humanities and IT streams.</p>
+          <h3>What are the school timings?</h3>
+          <p>School opens at 9 AM and closes at 4 PM.</p>
+          <h3>Do you provide extracurricular activities?</h3>
+          <p>Yes, we provide sports, arts, and cultural programs for overall development.</p>
+        </div>
+      </section>
+
+      <section id="events">
+        <h2>Events</h2>
+        <p>Check out our upcoming school events and celebrations!</p>
+      </section>
+
+      <section id="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="message">Message:</label>
+          <textarea id="message" name="message" required></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+        <div id="responseMessage"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div>
+      <p>Company Name: Digital Higher Secondary School</p>
+      <p>Contact: info@digitalhss.edu | Tel: (123) 4506-7089990</p>
+    </div>
+    <h3>Our Location</h3>
+    <p>Address: Manthali 14, Ramechhap, Nepal</p>
+
+    <div style="flex: 1; display: flex; justify-content: center;">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3556280.891915764!2d85.78612371909755!3d27.586294499974864!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39efabc7e3206b9d%3A0x68aefcd5a0e58f12!2sManthali%2C%20Ramechhap%20District%2C%20Nepal!5e0!3m2!1sen!2snp!4v1632073275679!5m2!1sen!2snp"
+        width="1000"
+        height="250"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"></iframe>
+    </div>
+
+    <p>&copy; 2024 Digital Higher Secondary School. All rights reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script>
+    document.getElementById("contactForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      const name = document.getElementById("name").value;
+      const responseMessage = document.getElementById("responseMessage");
+      responseMessage.textContent = `Thank you, ${name}! Your message has been sent.`;
+      document.getElementById("contactForm").reset();
+    });
+  </script>
+</body>
+</html>
